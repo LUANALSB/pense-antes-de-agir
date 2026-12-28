@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04050a"/>
+      <stop offset="0.5" stop-color="#0d1020"/>
+      <stop offset="1" stop-color="#1c0f33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#905BFF"/>
+      <stop offset="0.55" stop-color="#2E7CFF"/>
+      <stop offset="1" stop-color="#18D6C2"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#905BFF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#905BFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <circle cx="1040" cy="320" r="360" fill="url(#glow)"/>
+  <circle cx="90" cy="600" r="240" fill="#18D6C2" opacity="0.07"/>
+  <g stroke="#ffffff" stroke-opacity="0.05">
+    <path d="M0 160 H1280 M0 320 H1280 M0 480 H1280 M320 0 V640 M640 0 V640 M960 0 V640"/>
+  </g>
+  <g font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif">
+    <rect x="90" y="86" width="86" height="12" rx="6" fill="url(#accent)"/>
+    <text x="90" y="152" font-size="29" font-weight="700" letter-spacing="7" fill="#18D6C2">SKILL DE AGENTE · KOVANTU DIGITAL</text>
+    <text x="84" y="318" font-size="168" font-weight="900" letter-spacing="2" fill="#F5F6F7">PENSE</text>
+    <text x="88" y="428" font-size="96" font-weight="900" fill="url(#accent)">antes de agir</text>
+    <text x="92" y="508" font-size="36" font-weight="600" fill="#E8EBF0">“Abre pra eu ver” é mostrar — não resolver por ele.</text>
+    <text x="92" y="562" font-size="27" fill="#9AA3B2">Antes de encerrar, publicar, enviar ou gastar: relê a ordem. Cumpre ela primeiro.</text>
+  </g>
+  <g transform="translate(960,180)">
+    <circle cx="140" cy="140" r="128" fill="#0d1020" fill-opacity="0.55" stroke="url(#accent)" stroke-width="9"/>
+    <rect x="98" y="76" width="30" height="128" rx="15" fill="#F5F6F7"/>
+    <rect x="152" y="76" width="30" height="128" rx="15" fill="url(#accent)"/>
+  </g>
+</svg>
