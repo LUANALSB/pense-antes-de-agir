@@ -1,4 +1,4 @@
-![Pense antes de agir](assets/capa.webp)
+![Pense antes de agir](assets/capa.png)
 
 # Pense antes de agir
 
